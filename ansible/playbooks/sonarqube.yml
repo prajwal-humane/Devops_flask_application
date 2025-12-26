@@ -1,0 +1,6 @@
+- hosts: tools
+  become: yes
+  tasks:
+    - name: SonarQube is running via Docker Compose (already)
+      debug:
+        msg: "SonarQube is deployed via Terraform user_data docker-compose.tools.yml on port 9000"
